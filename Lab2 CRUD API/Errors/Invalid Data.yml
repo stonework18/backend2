@@ -1,0 +1,21 @@
+info:
+  name: Invalid Data
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: http://localhost:3000/students
+  body:
+    type: json
+    data: |-
+      {
+        "name": "Без группы"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
